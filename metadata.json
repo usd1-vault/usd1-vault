@@ -1,0 +1,6 @@
+{
+  "name": "USD1 Vault",
+  "symbol": "USD1",
+  "description": "USD1 Vault é um projeto de token digital planejado para a rede Solana. A arquitetura proposta prevê cofres independentes associados a USDT e USDC. As regras de emissão, conversão, taxas e disponibilidade dependerão da implementação e verificação do protocolo. A existência de tokens USD1 em cofres não representa, por si só, garantia de paridade nem reserva financeira externa.",
+  "image": "https://salmon-petite-takin-424.mypinata.cloud/ipfs/bafybeifhvfgk5y6zg2oxis4sv6gjn6lsy3ca5afobtzwfc6roicvxa5u4u"
+}
